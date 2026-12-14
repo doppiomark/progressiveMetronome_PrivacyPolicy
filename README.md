@@ -26,7 +26,7 @@ The app is developed by **Doppio App Design** ("we", "us"). For the purposes of 
 Marco Marchesi is the data controller for the limited processing described in section 5
 (messages you send us). For everything else, no personal data reaches us.
 
-Contact: **info@supportdoppioappdesign**
+Contact: **info@supportdoppioappdesign.com**
 
 ## 2. What the app handles and where it stays
 
